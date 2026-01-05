@@ -1,0 +1,44 @@
+.light {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  color: #000;
+}
+
+.dark {
+  background: #121212;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+/* Button */
+.theme-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* Cards in dark mode */
+.dark .weather-card,
+.dark .forecast-card,
+.dark .mood-card,
+.dark .outfit-card {
+  background: #1e1e1e;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+/* Inputs & buttons */
+.dark input {
+  background: #2c2c2c;
+  color: #ffffff;
+}
+
+.dark button {
+  background: #4a6cf7;
+  color: white;
+}
